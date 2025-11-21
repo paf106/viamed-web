@@ -2,6 +2,11 @@
 
 Simple web for Viamed technical interview.
 
+<img width="1305" height="805" alt="image" src="https://github.com/user-attachments/assets/8769dd99-e661-463e-8540-dbffbc80964e" />
+<img width="1305" height="805" alt="image" src="https://github.com/user-attachments/assets/18c57fb0-3e36-4c03-bd5b-79a3ac1e9015" />
+
+
+
 ## Installation
 1. Clone the repository:
 ```bash
